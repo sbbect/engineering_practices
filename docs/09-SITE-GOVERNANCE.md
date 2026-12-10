@@ -27,8 +27,8 @@ Monthly: navigation, ownership, broken links and pending decisions.
 Quarterly: competence, technology adoption, offering validity and strategic capability choices.  
 On incidents or material policy shifts: update immediately after approval.
 
-## Maintainer checklist
-- [ ] No organization-specific confidential data or employee identifiers
+## People-first editorial standard\nFollow [people-first language and workforce terminology](11-PEOPLE-FIRST-LANGUAGE.md). Preserve formal legal/HR classifications only where precision is necessary; do not describe people as interchangeable resources.\n\n## Maintainer checklist
+- [ ] People-first language checked in titles, fields, tables and prose\n- [ ] No organization-specific confidential data or employee identifiers
 - [ ] Every proposed target labeled as proposed
 - [ ] Credible source or explicit inference for external-company claims
 - [ ] Owner, review date and decision status where operationally important
