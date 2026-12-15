@@ -8,7 +8,8 @@
 | Commercial readiness | Count of sales meetings or reusable assets | Technically qualified solutions and authorized, measurable reuse | Commercial and Delivery validation |
 | Delivery evidence | Activity, velocity and process compliance alone | Technical quality, transparent risk, reliable client outcomes and handoff | Delivery/Engineering RACI |
 | AI investment | Training completions or tools purchased | Applied proficiency and safely measured productivity or client benefit | Security, Finance and people leaders |
-| People measures | Every contractual relationship treated as identical | Appropriate people support and development for each eligible population | People/Legal-approved categories |
+| People ownership versus tiering | Support tier mistaken for a people-management reporting change | In the illustrative SB_Org model, Engineering owns its engineers as people across tiers; tiers determine interaction cadence and support depth | Engineering sponsor; HR validates legal and systems implementation |
+| Organizational implementation | Practice definitions and future operation treated as one completion event | Five-step sequence: structure/model → tiering → practices defined → roundtable activation → transition in overlapping waves | Approved design, roster, charters, named stewards and communication evidence |
 | Economics | Efficiency claims without cost or quality context | Net benefits, release quality and explicit scale/stop decision | Finance/Delivery agreement |
 
 ## Supersession discipline
