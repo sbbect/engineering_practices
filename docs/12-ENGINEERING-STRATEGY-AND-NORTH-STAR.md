@@ -25,6 +25,15 @@ Develop exceptional engineering talent, standards, and repeatable technical capa
 | Practices and roundtables | Competencies, standards, technical learning, approved reusable assets and evidence | Become another layer of line management by default |
 | Scorecard | Valid definitions, baselines, owners, trends and decisions | Count activity as business impact without validation |
 
+## Organizing an engineering function: five implementation steps
+1. **Confirm structure and operating model.** Treat a documented target design as design-complete while separately tracking approval, RACI and adoption gaps.
+2. **Classify engagement support tiers.** For this SB_Org example, Engineering retains people ownership for engineers across all tiers; tiers change cadence and support depth, not people accountability. Client Delivery owns client commitments. A real organization must validate employment policy and scope.
+3. **Confirm practice definitions.** Use existing charters and 6W assessments; distinguish documented practices from active, funded roundtables.
+4. **Activate practices and roundtables.** Name stewards, qualified contributors, capacity, cadence and measurable initiatives tied to enterprise and Engineering outcomes.
+5. **Transition in waves.** Align reporting records, communication, manager coverage, delivery interfaces and escalations. Practice activation may overlap transition; it need not be permanently finished first.
+
+**Example completion evidence:** controlled org design; 100% of in-scope engineers with a named Engineering people owner, practice home and tier (or an explicitly owned reconciliation exception); approved practice boundaries; active roundtable initiatives; communicated reporting and escalation. Numeric targets and dates require local approval.
+
 ## Core operating principles
 - A practice is a professional community and technical capability home; not necessarily a reporting unit.
 - Technical and client-delivery accountability must be explicitly distinguished. Commercial owns sales commitments; Delivery owns client commitments; Engineering owns agreed technical quality, capabilities and professional support; People owns employment policy; Finance validates financial claims.
