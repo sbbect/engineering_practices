@@ -1,48 +1,40 @@
-# SB_Org | Engineering OKR and KPI Cascade
-**Status:** Illustrative template; targets must be chosen and approved by the adopting organization.
+# Engineering Outcomes and Measures
+**SB_Org Engineering North Star | Practical operating guidance**
 
-## Five objective archetypes and candidate key results
-| Objective | Example measurable key results (choose, baseline, then target) | Typical shared partners |
+Engineering measures progress in five areas, reflecting the outcomes we intend to create. A useful scorecard connects technical and people outcomes to Commercial, Delivery and client value without confusing shared responsibilities.
+
+| Goal | What success looks like | Useful indicators |
 | --- | --- | --- |
-| O1 Commercial readiness | % qualified pursuits technically validated; % priority offerings with verified skills, risks, support and delivery assumptions; response SLA compliance | Sales, Account Management, Delivery |
-| O2 Delivery excellence | Priority engagements with named technical owners; critical risk mitigation timeliness; normalized escaped severe defects; validated client technical concerns closed | Delivery, PMO, client account leads |
-| O3 Differentiated capabilities | Cross-engagement reuse with permission and measured benefit; approved AI/technical improvements with quality safeguards; standards adopted by intended teams | Practices, Security, Commercial, Delivery |
-| O4 People and talent | Priority competency/backup coverage; development-plan coverage for eligible team members; skill gap mitigation plans; assessed practical AI proficiency | People, Resourcing, Engineering leaders |
-| O5 Sustainable economics | Rolling demand/skill forecast coverage; validated productivity/quality improvements; investment decisions with cost, benefit and stop/scale evidence; approved decision-right adoption | Finance, Resourcing, Delivery |
+| Commercial readiness | Credible solutions and skills available when opportunities arise | Technical response timeliness; validated solution readiness; capability coverage |
+| Delivery excellence | Predictable, high-quality technical execution | Engineering health; material risks managed on time; production quality |
+| Differentiated capabilities | Innovation becomes useful beyond one engagement | Applied AI proficiency; validated reuse and adoption; observed benefits |
+| People and talent | Engineers grow, receive support and are ready for future work | Growth-plan coverage; critical skill and leadership coverage; mentoring effectiveness |
+| Sustainable economics | Repeatable delivery improves efficiency without quality loss | Validated productivity improvements; demand/skills forecast accuracy; effective decision ownership |
 
-## Executive KPI catalogue (example set of 12)
-| KPI | Definition required before use | Objective |
-| --- | --- | --- |
-| Qualified commercial engineering response | Substantive responses on time / eligible technical support requests | O1 |
-| Solution/competence readiness | Approved priority solution packages with verified skill coverage and feasibility / all approved packages | O1 |
-| Strategic technical coverage | Priority capabilities with validated specialists and continuity / all priority capabilities | O4 |
-| Technical engagement health | Priority engagements assessed against approved green/amber/red criteria | O2 |
-| Production technical quality | Like-for-like escaped severity count or rate; SLOs where relevant | O2 |
-| Critical technical risk timeliness | Critical mitigations completed by due date / due mitigations | O2 |
-| Applied AI proficiency | Relevant capabilities demonstrated in approved practical tasks / assessed eligible competencies | O3, O4 |
-| Growth and coverage | Eligible development objectives supported; critical leadership/specialist backups | O4 |
-| Reusable capability adoption | Authorized second-use deployment with value evidence | O3 |
-| Verified engineering productivity | Finance/Delivery-validated net time or cost improvement without quality regression | O5 |
-| Demand/capacity forecast reliability | Eligible demand covered and variance to actual skill availability | O5 |
-| Operating model effectiveness | Priority decisions using approved RACI; overdue cross-functional escalations | O5 |
+## A balanced executive view
+A useful executive dashboard includes 12 complementary indicators:
 
-## Measurement card for each KPI
-Name: __  
-What decision this drives: __  
-Numerator / denominator / exclusions: __  
-Population and reporting period: __  
-Baseline, method and confidence: __  
-Proposed target, owner and approval: __  
-Data source and refresh cadence: __  
-Shared accountable functions: __  
-Guardrail (quality, fairness, security, cost, client permission): __  
-Actual, trend, explanation and next action: __
+1. Qualified commercial Engineering response
+2. Solution and competency readiness
+3. Strategic technical capability coverage
+4. Priority-engagement Engineering health
+5. Production quality and reliability
+6. Critical technical-risk resolution
+7. Demonstrated AI proficiency
+8. People development and backup coverage
+9. Reusable capability adoption
+10. Verified Engineering productivity
+11. Demand and capacity forecast reliability
+12. Operating-model effectiveness
 
-## Boundaries
-- Business revenue, win rates, NRR, EBITDA and company-wide attrition can be **enterprise context indicators**, not automatically Engineering-owned.
-- If the enterprise has an existing time-to-value index, map Engineering-controlled inputs to that definition; do not invent a conflicting one.
-- Activity indicators such as number of committees, certifications or assets created are **enablers**. Validate effectiveness through demonstrated competency, adoption, quality and client value.
-- No numeric target in this catalogue is a commitment. Set targets only after baseline, scope, capacity and approval.
+## The principles behind measurement
+- **Measure outcomes, not just activities.** A practice meeting, certification or accelerator is an input until its effectiveness is demonstrated.
+- **Protect quality and people.** Faster delivery must not worsen reliability, security, maintainability or sustainable team capacity.
+- **Respect shared accountability.** Commercial owns sales outcomes; Delivery owns client commitments; People owns formal employment policy; Engineering owns technical expertise, quality, growth support and agreed improvements.
+- **Use verified baselines.** Definitions, data sources, eligible populations and targets should be agreed before reporting results.
+- **Focus on decisions.** The scorecard should expose gaps, lessons and next actions, not create reporting overhead.
 
-## Monthly and quarterly operating rhythm
-Monthly: review the 12-KPI exceptions, account technical risks, skills coverage, forecast variance and committed improvement evidence. Quarterly: choose which capabilities to launch, validate, scale or retire; reconcile strategy and practice outputs. Publish a change register for any replaced target or metric.
+## Where to go next
+Practice leaders translate this direction into measurable initiatives using the [Practice Initiative Template](templates/13-practice-initiative-alignment.md). Reference the [Engineering Direction](12-ENGINEERING-STRATEGY-AND-NORTH-STAR.md) and the [Practice Governance](08-PRACTICE-GOVERNANCE-AND-QUALIFICATION.md) guide.
+
+*Metrics and target values here are examples; an adopting organization must approve its own.*
