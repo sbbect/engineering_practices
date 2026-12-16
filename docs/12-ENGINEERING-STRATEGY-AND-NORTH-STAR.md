@@ -15,7 +15,7 @@ Develop exceptional engineering talent, standards and repeatable technical capab
 5. **Sustainable economics:** Improve capability readiness, productivity and reuse without compromising quality or people.
 
 ## How Engineering creates value
-**For clients:** sound engineering judgment, reliable execution, practical innovation and technology that supports real workflows.
+**For clients:** sound engineering judgment, reliable execution, practical innovation and technology that supports real workflows. We strengthen long-term client relationships by addressing technical friction early and following through on engineering commitments.
 
 **For Commercial:** technical discovery, solution feasibility, relevant capabilities and evidence-backed differentiation.
 
@@ -37,4 +37,4 @@ The operating model is established through five straightforward steps: **define 
 
 Explore the [Engineering Practices](practices/README.md), [Practice Governance](08-PRACTICE-GOVERNANCE-AND-QUALIFICATION.md), [People-First Language](11-PEOPLE-FIRST-LANGUAGE.md) and [Engineering Outcomes and Measures](13-OKR-KPI-CASCADE.md).
 
-*This SB_Org site is a generalized example. An adopting organization must confirm its own organizational decisions, approved policies and targets.*
+*Generalized engineering guidance. Client-specific decisions and commitments belong in the organizations that own them.*
