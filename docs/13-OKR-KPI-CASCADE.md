@@ -30,11 +30,11 @@ A useful executive dashboard includes 12 complementary indicators:
 ## The principles behind measurement
 - **Measure outcomes, not just activities.** A practice meeting, certification or accelerator is an input until its effectiveness is demonstrated.
 - **Protect quality and people.** Faster delivery must not worsen reliability, security, maintainability or sustainable team capacity.
-- **Respect shared accountability.** Commercial owns sales outcomes; Delivery owns client commitments; People owns formal employment policy; Engineering owns technical expertise, quality, growth support and agreed improvements.
+- **Respect shared accountability.** Commercial owns sales outcomes and client relationships; Delivery owns client commitments; People owns formal employment policy; Engineering owns technical expertise, quality, growth support and agreed improvements. Engineering supports lasting client confidence through dependable technical delivery, not through a separate retention target.
 - **Use verified baselines.** Definitions, data sources, eligible populations and targets should be agreed before reporting results.
 - **Focus on decisions.** The scorecard should expose gaps, lessons and next actions, not create reporting overhead.
 
 ## Where to go next
 Practice leaders translate this direction into measurable initiatives using the [Practice Initiative Template](templates/13-practice-initiative-alignment.md). Reference the [Engineering Direction](12-ENGINEERING-STRATEGY-AND-NORTH-STAR.md) and the [Practice Governance](08-PRACTICE-GOVERNANCE-AND-QUALIFICATION.md) guide.
 
-*Metrics and target values here are examples; an adopting organization must approve its own.*
+*The measures illustrate what to evaluate. Actual targets belong in the accountable organization's operating scorecard.*
